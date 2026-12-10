@@ -233,6 +233,7 @@ Welcome to Awesome AI Tools! Dive into my curated list of AI list, featuring top
 - [Ideogram](https://ideogram.ai/) - A text-to-image platform to make creative expression more accessible.
 - [KREA](https://www.krea.ai/) - Generate high quality visuals with an AI that knows about your styles, concepts, or products.
 - [Nightcafe](https://creator.nightcafe.studio/) - NightCafe Creator is an AI Art Generator app with multiple methods of AI art generation.
+- [AI Christmas](https://aichristmas.io/) - Combine 1 to 6 separate family and pet photos into one photorealistic Christmas portrait, printable 5x7 300 DPI greeting card, or 10-second holiday video with a free no-signup preview.
 
 ### Graphic design
 
