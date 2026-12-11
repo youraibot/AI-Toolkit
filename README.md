@@ -208,6 +208,7 @@ Welcome to Awesome AI Tools! Dive into my curated list of AI list, featuring top
 -[Canva](https://www.canva.com/) - Generate and Edit your Pictures with the help of AI
 
 ### Services
+- [H3Img](https://h3img.com/) - An independent browser-based studio using MiniMax H3 Image to create images from text prompts and edit photos with up to 16 reference images in 2K or 4K.
 
 - [Craiyon](https://www.craiyon.com/) - Craiyon, formerly DALL-E mini, is an AI model that can draw images from any text prompt.
 - [DreamStudio](https://beta.dreamstudio.ai/) - DreamStudio is an easy-to-use interface for creating images using the Stable Diffusion image generation model.
