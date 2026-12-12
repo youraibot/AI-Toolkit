@@ -223,6 +223,7 @@ Welcome to Awesome AI Tools! Dive into my curated list of AI list, featuring top
 - [modyfi](https://www.modyfi.io/) - The image editor you've always wanted. AI-powered creative tools in your browser. Real-time collaboration.
 - [Ponzu](https://www.ponzu.ai/) - Ponzu is your free AI logo generator. Build your brand with creatively designed logos in seconds, using only your imagination.
 - [PhotoRoom](https://www.photoroom.com/) - Create product and portrait pictures using only your phone. Remove background, change background and showcase products.
+- [Ghost Mannequin Tool](https://www.ghostmannequintool.com/) - AI ghost mannequin and flat lay product photos for clothing sellers, with batch processing for up to 50 images. First image is free; one-time packs start at $2.99 for 10 images, with no subscription.
 - [Avatar AI](https://avatarai.me/) - Create your own AI-generated avatars.
 - [ClipDrop](https://clipdrop.co/) - Create professional visuals without a photo studio, powered by [stability.ai](https://stability.ai/).
 - [Lensa](https://prisma-ai.com/lensa) - An all-in-one image editing app that includes the generation of personalized avatars using Stable Diffusion.
